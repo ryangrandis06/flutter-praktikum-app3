@@ -1,0 +1,276 @@
+# ------------------------------------------------------------------------------
+# Flutter / Dart
+# ------------------------------------------------------------------------------
+
+# Flutter generated files
+.dart_tool/
+.pub/
+.pub-cache/
+.packages
+build/
+flutter_*.png
+*.lock
+*.log
+*.dart_tool
+*.flutter-plugins
+*.flutter-plugins-dependencies
+
+# Flutter iOS specific
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/Podfile.lock
+
+# Flutter Android specific
+**/android/gradle/
+**/android/local.properties
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/app/androidTest
+**/android/app/test
+**/android/app/build
+**/android/app/.classpath
+**/android/app/.project
+**/android/app/.settings
+**/android/.idea
+**/android/build
+
+# Flutter macOS specific
+**/macos/Flutter/Flutter.podspec
+**/macos/Flutter/Generated.xcconfig
+**/macos/Podfile.lock
+**/macos/Pods/
+**/macos/.symlinks/
+
+# Flutter Windows specific
+**/windows/flutter/
+**/windows/CMakeUserPresets.json
+**/windows/out/
+**/windows/Debug/
+**/windows/Release/
+**/windows/x64/
+**/windows/Generated Files/
+
+# Flutter Linux specific
+**/linux/flutter/
+**/linux/CMakeUserPresets.json
+**/linux/out/
+**/linux/Debug/
+**/linux/Release/
+
+# Flutter Web specific
+**/web/
+
+# ------------------------------------------------------------------------------
+# IDE / Editor
+# ------------------------------------------------------------------------------
+
+# Android Studio / IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+.classpath
+.project
+.settings/
+.gradle/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Xcode
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.xcworkspace
+!default.xcworkspace
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.hmap
+*.hmap.*
+*.pch
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+
+# ------------------------------------------------------------------------------
+# System Files
+# ------------------------------------------------------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+.directory
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Linux
+.directory
+*.pid
+*.seed
+*.pid.lock
+*.sock
+
+# ------------------------------------------------------------------------------
+# Test / Coverage
+# ------------------------------------------------------------------------------
+
+# Testing
+coverage/
+*.lcov
+*.test.dart
+*.test.dart.js
+*.test.html
+
+# Coverage reports
+test/.test_coverage.dart
+coverage.json
+*.gcno
+*.gcda
+*.gcov
+
+# ------------------------------------------------------------------------------
+# Dependency directories
+# ------------------------------------------------------------------------------
+
+# Node.js (if any)
+node_modules/
+
+# Python (if any)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ------------------------------------------------------------------------------
+# Logs and databases
+# ------------------------------------------------------------------------------
+
+*.log
+*.sql
+*.sqlite
+*.db
+*.pid
+*.seed
+*.pid.lock
+
+# ------------------------------------------------------------------------------
+# Environment and secrets
+# ------------------------------------------------------------------------------
+
+.env
+.env.local
+.env.production
+.keys
+*.pem
+*.key
+*.crt
+secrets.dart
+firebase_options.dart
+GoogleService-Info.plist
+google-services.json
+
+# ------------------------------------------------------------------------------
+# Temporary files
+# ------------------------------------------------------------------------------
+
+*.tmp
+*.temp
+*.cache
+*.bak
+*.backup
+*.old
+*.orig
+
+# ------------------------------------------------------------------------------
+# Archive files (not needed in repo)
+# ------------------------------------------------------------------------------
+
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.dmg
+*.iso
+
+# ------------------------------------------------------------------------------
+# Project specific
+# ------------------------------------------------------------------------------
+
+# APK / IPA / AAB files
+*.apk
+*.aab
+*.ipa
+*.dSYM.zip
+
+# Key stores
+*.jks
+*.keystore
+key.properties
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# Firebase
+firebase.json
+.firebase/
+
+# Gradle wrapper (keep the wrapper but not the jar)
+gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Local configuration
+local.properties
+!example.local.properties
+
+# Build outputs
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
